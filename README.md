@@ -12,6 +12,8 @@ A QR code and barcode scanner and generator that keeps everything on your device
 
 Built with Flutter for Android, iOS and the web. No account and no ads.
 
+[Open the web app](https://myqr-rho.vercel.app)
+
 [Promo video](assets/promo.mp4)
 
 ![Scan, create and history](assets/previews/preview-1.png)
